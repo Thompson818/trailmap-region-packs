@@ -4,48 +4,52 @@
     {
       "regionID": "mount-shasta-castle-crags",
       "name": "Mount Shasta / Castle Crags",
-      "revision": "dev-20261229-mount-shasta-castle-crags-v1-included-routes-19-01-github1",
+      "revision": "dev-20261229-mount-shasta-castle-crags-v1-included-routes-19-01-github2",
       "replaces": [
-        "dev-20261229-mount-shasta-castle-crags-v1-included-routes-19-01"
+        "dev-20261229-mount-shasta-castle-crags-v1-included-routes-19-01",
+        "dev-20261229-mount-shasta-castle-crags-v1-included-routes-19-01-github1"
       ],
-      "bytes": 31519930,
-      "sha256": "46dc3d0e3bb9a77f316f342a83b9e24990ea8f1794d1ce01fa22f0f33b4e6e8d",
-      "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/mount-shasta-castle-crags-v1-compatible/mount-shasta-castle-crags.trailmappack"
-    },
-    {
-      "regionID": "yosemite-national-park",
-      "name": "Yosemite National Park",
-      "revision": "dev-20261228-yosemite-v1-included-routes-50-01-github1",
-      "replaces": [
-        "dev-20261228-yosemite-v1-included-routes-50-01-overview-qa1",
-        "dev-20261228-yosemite-v1-included-routes-50-01"
-      ],
-      "bytes": 197116797,
-      "sha256": "16a9066581938332aff1557c395f00fcafaf7d5062e06d69f3d8031e26ae75b6",
-      "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/yosemite-v1/yosemite-national-park.trailmappack"
+      "bytes": 25365895,
+      "sha256": "a9e9fcbecbc5ddf659a49afb654e3c348468eb26704ae2cc16313cd5a29d5c49",
+      "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/mount-shasta-castle-crags-v2/mount-shasta-castle-crags.trailmappack"
     },
     {
       "regionID": "tahoe-desolation",
       "name": "Tahoe / Desolation",
-      "revision": "dev-20261228-cartography-v6-included-routes-50-01-github1",
+      "revision": "dev-20261228-cartography-v6-included-routes-50-01-github2",
       "replaces": [
         "dev-20261228-cartography-v6-included-routes-50-01-overview-qa1",
-        "dev-20261228-cartography-v6-included-routes-50-01"
+        "dev-20261228-cartography-v6-included-routes-50-01",
+        "dev-20261228-cartography-v6-included-routes-50-01-github1"
       ],
-      "bytes": 53067831,
-      "sha256": "5f5765a77ed2e3603c28c5b12fbf406af90594a3d9a2766a8cb89dba07cef37d",
-      "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/tahoe-vector-v1/tahoe-desolation.trailmappack"
+      "bytes": 49387420,
+      "sha256": "353b7117d4c5176636f3ffcd14155d941b141a99f3999fc557382deeee3be9cd",
+      "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/tahoe-v2/tahoe-desolation.trailmappack"
+    },
+    {
+      "regionID": "yosemite-national-park",
+      "name": "Yosemite National Park",
+      "revision": "dev-20261228-yosemite-v1-included-routes-50-01-github2",
+      "replaces": [
+        "dev-20261228-yosemite-v1-included-routes-50-01-overview-qa1",
+        "dev-20261228-yosemite-v1-included-routes-50-01",
+        "dev-20261228-yosemite-v1-included-routes-50-01-github1"
+      ],
+      "bytes": 171710168,
+      "sha256": "4e82f608eadc79b4bb10bdcdbf468f24f84faab524d874ad5145b8d63f236950",
+      "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/yosemite-v2/yosemite-national-park.trailmappack"
     },
     {
       "regionID": "glacier-national-park",
       "name": "Glacier National Park",
-      "revision": "7-landcover-included-routes-50-01-github1",
+      "revision": "glacier-expanded-v1-github1",
       "replaces": [
-        "7-landcover-included-routes-50-01"
+        "7-landcover-included-routes-50-01",
+        "7-landcover-included-routes-50-01-github1"
       ],
-      "bytes": 118271277,
-      "sha256": "3ee45ba9e61733619247ca1e8b4e7126cb54649aa349f90975f17af82d8c21ea",
-      "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/glacier-v1-existing-coverage/glacier-national-park.trailmappack"
+      "bytes": 201599394,
+      "sha256": "0e3cac87cb82c327785eee90c4d69a08c76d77e1cea3742297e1b310388f1bf2",
+      "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/glacier-v2-expanded/glacier-national-park.trailmappack"
     }
   ]
 }
