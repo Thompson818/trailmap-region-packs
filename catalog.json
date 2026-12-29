@@ -50,6 +50,14 @@
       "bytes": 201599394,
       "sha256": "0e3cac87cb82c327785eee90c4d69a08c76d77e1cea3742297e1b310388f1bf2",
       "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/glacier-v2-expanded/glacier-national-park.trailmappack"
+    },
+    {
+      "regionID": "santa-cruz-mountains",
+      "name": "Santa Cruz Mountains Redwoods",
+      "revision": "santa-cruz-mountains-v1-github1",
+      "bytes": 35649273,
+      "sha256": "0391c5179093760afa30de4dee2a3625d14ab47e8a3c5585344b20fbf4dd3324",
+      "downloadURL": "https://raw.githubusercontent.com/Thompson818/trailmap-region-packs/4ba5c1dcfa29ec2dfef7474a47e6efa92c2f795c/packs/santa-cruz-mountains.trailmappack"
     }
   ]
 }
