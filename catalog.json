@@ -50,6 +50,171 @@
       "bytes": 201599394,
       "sha256": "0e3cac87cb82c327785eee90c4d69a08c76d77e1cea3742297e1b310388f1bf2",
       "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/glacier-v2-expanded/glacier-national-park.trailmappack"
+    },
+    {
+      "regionID": "big-sur-ventana",
+      "name": "Big Sur / Ventana Wilderness",
+      "revision": "local-candidate-20270102",
+      "replaces": [],
+      "generationDate": "2027-01-01T22:56:04Z",
+      "packKind": "standard",
+      "bytes": 58415781,
+      "sha256": "44f589f2bd554a213cbe9dd885fa6e3765ad557770b1438c622d5260939b7b5b",
+      "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/big-sur-ventana-v1/big-sur-ventana.trailmappack"
+    },
+    {
+      "regionID": "death-valley-national-park",
+      "name": "Death Valley National Park",
+      "revision": "death-valley-national-park-v2",
+      "replaces": [],
+      "generationDate": "2027-01-02",
+      "packKind": "standard",
+      "bytes": 195904132,
+      "sha256": "cbbb62ad5b132e6a01a2e030d3e77b7d7e7973e96fb7e4886ab855344c623dfb",
+      "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/death-valley-national-park-v1/death-valley-national-park.trailmappack"
+    },
+    {
+      "regionID": "emigrant-wilderness",
+      "name": "Emigrant Wilderness / Stanislaus Core",
+      "revision": "emigrant-wilderness.local2",
+      "replaces": [],
+      "generationDate": "2027-01-01T00:00:00Z",
+      "packKind": "standard",
+      "bytes": 23711742,
+      "sha256": "bff119d006d5b0a30ce9b151b955ff44524627b72daf19999a4b948e14aacd0e",
+      "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/emigrant-wilderness-v1/emigrant-wilderness.trailmappack"
+    },
+    {
+      "regionID": "golden-trout-wilderness",
+      "name": "Golden Trout Wilderness",
+      "revision": "golden-trout-wilderness.local2",
+      "replaces": [],
+      "generationDate": "2027-01-01T00:00:00Z",
+      "packKind": "standard",
+      "bytes": 26211293,
+      "sha256": "49d79907493073d739b8c0f6778623add64169123d0c314f2cd15a645d908000",
+      "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/golden-trout-wilderness-v1/golden-trout-wilderness.trailmappack"
+    },
+    {
+      "regionID": "john-muir-wilderness",
+      "name": "John Muir Wilderness",
+      "revision": "john-muir-wilderness.local2",
+      "replaces": [],
+      "generationDate": "2027-01-01T00:00:00Z",
+      "packKind": "standard",
+      "bytes": 64877859,
+      "sha256": "42f8a0aa7963b45f1d40e97cf0641c9164058411af9bcacd1192b80670ee1eac",
+      "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/john-muir-wilderness-v1/john-muir-wilderness.trailmappack"
+    },
+    {
+      "regionID": "joshua-tree-national-park",
+      "name": "Joshua Tree National Park",
+      "revision": "joshua-tree-national-park-20270102",
+      "replaces": [],
+      "generationDate": "2027-01-02T00:00:00Z",
+      "packKind": "standard",
+      "bytes": 83707583,
+      "sha256": "86560cf6ccc2fc7bd6423221b61d29e623b51343a03a66e993bfb2e1c3cbdd7e",
+      "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/joshua-tree-national-park-v1/joshua-tree-national-park.trailmappack"
+    },
+    {
+      "regionID": "lassen-volcanic-national-park",
+      "name": "Lassen Volcanic National Park",
+      "revision": "dev-20270101-lassen-volcanic-national-park-v2-included-routes-43-01",
+      "replaces": [],
+      "generationDate": "2027-01-01",
+      "packKind": "standard",
+      "bytes": 22101839,
+      "sha256": "8d566ef78c2738f419ab24e47de1dd49910a299b4709060050a5cac94649eddd",
+      "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/lassen-volcanic-national-park-v1/lassen-volcanic-national-park.trailmappack"
+    },
+    {
+      "regionID": "mammoth-ansel-adams",
+      "name": "Mammoth Lakes / Ansel Adams Wilderness",
+      "revision": "dev-20270101-mammoth-ansel-adams-v2-routes15",
+      "replaces": [],
+      "generationDate": "2027-01-01T21:35:30Z",
+      "packKind": "standard",
+      "bytes": 67542618,
+      "sha256": "e86d7fc28d8e029805488e36d54e07ce8054ad446d67c0c867f5f84f794fb33f",
+      "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/mammoth-ansel-adams-v1/mammoth-ansel-adams.trailmappack"
+    },
+    {
+      "regionID": "point-reyes",
+      "name": "Point Reyes National Seashore / Samuel P. Taylor State Park",
+      "revision": "dev-20270101-point-reyes-v2-included-routes-36-01",
+      "replaces": [],
+      "generationDate": "2027-01-01",
+      "packKind": "standard",
+      "bytes": 22195365,
+      "sha256": "1c05787f9fca61d1f9931e50ddba89f566bf788b5ac35bd792fae1d6b884c1f3",
+      "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/point-reyes-v1/point-reyes.trailmappack"
+    },
+    {
+      "regionID": "redwood-national-state-parks",
+      "name": "Redwood National and State Parks",
+      "revision": "redwood-national-state-parks.local2",
+      "replaces": [],
+      "generationDate": "2027-01-01T00:00:00Z",
+      "packKind": "standard",
+      "bytes": 11906722,
+      "sha256": "3b7656e1fbf624397c0888a920f0860bf3c7147ea6c73aba674415fab213c5a6",
+      "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/redwood-national-state-parks-v1/redwood-national-state-parks.trailmappack"
+    },
+    {
+      "regionID": "san-bernardino-mountains",
+      "name": "San Bernardino Mountains",
+      "revision": "local-candidate-20270102",
+      "replaces": [],
+      "generationDate": "2027-01-01T21:46:50Z",
+      "packKind": "standard",
+      "bytes": 214517400,
+      "sha256": "6a16af9c1a249525f021977ea910e829045865571d65988e41eb051c3508b713",
+      "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/san-bernardino-mountains-v1/san-bernardino-mountains.trailmappack"
+    },
+    {
+      "regionID": "san-gabriel-mountains",
+      "name": "Angeles National Forest / San Gabriel Mountains",
+      "revision": "dev-20270101-san-gabriel-mountains-v2-included-routes-25-01",
+      "replaces": [],
+      "generationDate": "2027-01-01",
+      "packKind": "standard",
+      "bytes": 245084559,
+      "sha256": "ab595d6851300b67d8a7b7b7358b754b53f1386cd0a06510aca8314f4cf1761d",
+      "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/san-gabriel-mountains-v1/san-gabriel-mountains.trailmappack"
+    },
+    {
+      "regionID": "san-jacinto-mountains",
+      "name": "San Jacinto Mountains",
+      "revision": "local-candidate-20270102",
+      "replaces": [],
+      "generationDate": "2027-01-01T22:48:13Z",
+      "packKind": "standard",
+      "bytes": 82053621,
+      "sha256": "619545f1dcfff414b45e991a62fa49fef33869affcc17e591a16cde552cb1866",
+      "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/san-jacinto-mountains-v1/san-jacinto-mountains.trailmappack"
+    },
+    {
+      "regionID": "santa-monica-mountains",
+      "name": "Santa Monica Mountains / Malibu Creek / Point Mugu",
+      "revision": "dev-20270101-santa-monica-mountains-v2-included-routes-45-01",
+      "replaces": [],
+      "generationDate": "2027-01-01",
+      "packKind": "standard",
+      "bytes": 72811283,
+      "sha256": "f5a8627c126eb875f1f5306676387631b3cb18d524a83d528c27f8c43eca75f5",
+      "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/santa-monica-mountains-v1/santa-monica-mountains.trailmappack"
+    },
+    {
+      "regionID": "sequoia-kings-canyon",
+      "name": "Sequoia & Kings Canyon",
+      "revision": "sequoia-kings-canyon-v2",
+      "replaces": [],
+      "generationDate": "2027-01-01",
+      "packKind": "standard",
+      "bytes": 158776046,
+      "sha256": "ca860640f6d6483c7a975c9f1ada8614b7a025a5b07647bf62302f1a7635b86d",
+      "downloadURL": "https://github.com/Thompson818/trailmap-region-packs/releases/download/sequoia-kings-canyon-v1/sequoia-kings-canyon.trailmappack"
     }
   ]
 }
